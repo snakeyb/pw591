@@ -1,0 +1,19 @@
+/*PropertyPipeline custom colours */
+:root {
+  /*Background*/
+  --navbar-inverse-bg: #4A6492;
+  /*Text colour*/
+  --navbar-inverse-link-color: #FFFFFF;
+  /*Text hover colour*/
+  --navbar-inverse-link-hover-color: #FFFFFF;
+  /*Icon colour*/
+  --navbar-inverse-link-icon-color: #FFFFFF;
+  /*Active menu item bg*/
+  --navbar-inverse-link-active-bg: #4A6086;
+  /*Menu item hover bg*/
+  --navbar-inverse-link-hover-bg: #596E93;
+  /*Menu icon hover and selected*/
+  --navbar-inverse-link-icon-hover-color: #FFFFFF;
+  /*Login dialog heading*/
+  --login-panel-heading-bg: #4A6492;
+}
