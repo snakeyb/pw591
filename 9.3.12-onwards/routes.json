@@ -1,0 +1,12 @@
+[
+    {
+        "route": "/RefurbAuth",
+        "method": "get",
+        "actionClassName": "Espo\\Custom\\Api\\RefurbAuth"
+    },
+    {
+        "route": "/App/about",
+        "method": "get",
+        "actionClassName": "Espo\\Custom\\Api\\GetAbout"
+    }
+]
